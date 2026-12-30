@@ -24,3 +24,8 @@ msgctxt ""
 "model:account.financial.statement.report-analytic_account.account,name:"
 msgid "Report Analytic Accounts"
 msgstr "Informe de cuentas analíticas"
+
+msgctxt ""
+"model:account.financial.statement.report-analytic_account.account,string:"
+msgid "Account Financial Statement Report - Analytic Account"
+msgstr "Informe de estados financieros - Cuenta analítica"
